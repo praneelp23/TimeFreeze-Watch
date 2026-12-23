@@ -26,3 +26,5 @@ Praneel
 - Emergency automatic time resume.
 - Smart battery-saving mode.
 - Digital countdown display.
+
+GIAN IS THE BEST
