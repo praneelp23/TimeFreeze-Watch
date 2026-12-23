@@ -27,5 +27,4 @@ Praneel
 - Smart battery-saving mode.
 - Digital countdown display.
 
-🚀 Solution
-The TimeFreeze Watch is a magical gadget that temporarily stops time for everyone except its user. It allows the user to complete important tasks without losing real-world time.
+
