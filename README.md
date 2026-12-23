@@ -20,3 +20,9 @@ without losing real-world time.
 
 ## 👨‍💻 Inventor
 Praneel
+
+## 🔥 New Upgrades
+- Voice-controlled time freezing.
+- Emergency automatic time resume.
+- Smart battery-saving mode.
+- Digital countdown display.
